@@ -37,12 +37,13 @@ try {
       const scope = site.frame ? page.frameLocator(site.frame) : page;
       const heading = scope.locator(site.heading).first();
       await heading.waitFor({ state: 'visible', timeout: 7000 });
-      if (site.dark) {
-        const toggle = page.getByRole('button', { name: /switch to dark mode/i });
-        if (await toggle.count()) { await toggle.first().click(); await page.mouse.move(0, 0); }
-      }
       await page.evaluate(() => Promise.race([document.fonts.ready, new Promise((resolve) => setTimeout(resolve, 1500))]));
       await page.waitForTimeout(3000);
+      if (site.dark) {
+        // The site may already be dark by now; only switch it if it is still light.
+        const toggle = page.getByRole('button', { name: /switch to dark mode/i }).first();
+        if (await toggle.isVisible()) { await toggle.click({ timeout: 5000 }); await page.waitForTimeout(800); }
+      }
       const title = await page.title();
       const text = (await heading.innerText()).trim();
       if (!text || blocked.test(`${title} ${text}`)) throw new Error('the visible title was missing or the site showed a gate');
