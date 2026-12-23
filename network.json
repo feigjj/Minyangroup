@@ -1,0 +1,126 @@
+{
+ "categories": [
+  {
+   "id": "home",
+   "name": "Home & Repairs"
+  },
+  {
+   "id": "israel-help",
+   "name": "Help in Israel"
+  },
+  {
+   "id": "torah",
+   "name": "Torah Learning"
+  },
+  {
+   "id": "kids",
+   "name": "Kids & Family"
+  },
+  {
+   "id": "news",
+   "name": "News & Media"
+  },
+  {
+   "id": "community",
+   "name": "Community & Social"
+  },
+  {
+   "id": "shopping",
+   "name": "Shopping & Marketplace"
+  },
+  {
+   "id": "work",
+   "name": "Jobs & Business"
+  },
+  {
+   "id": "travel",
+   "name": "Travel & Hospitality"
+  },
+  {
+   "id": "simchas",
+   "name": "Simchas & Events"
+  }
+ ],
+ "companies": [
+  {
+   "id": "torahtales",
+   "name": "TorahTales",
+   "category": "kids",
+   "url": "https://torahtales.app",
+   "color": "#203144",
+   "description": "Illustrated Jewish storytelling for children and families."
+  },
+  {
+   "id": "torah-games",
+   "name": "Torah Games",
+   "category": "kids",
+   "url": "https://torahgames.app",
+   "color": "#244131",
+   "description": "Interactive Jewish games and educational entertainment."
+  },
+  {
+   "id": "torah-everyday",
+   "name": "Torah Everyday",
+   "category": "torah",
+   "url": "https://toraheveryday.app",
+   "color": "#dfd4b8",
+   "description": "Accessible daily Torah learning and Jewish education."
+  },
+  {
+   "id": "instayid",
+   "name": "InstaYid",
+   "category": "community",
+   "url": "https://instayid.com",
+   "color": "#16263d",
+   "description": "A social platform connecting the Jewish community."
+  },
+  {
+   "id": "oy-vey-daily",
+   "name": "Oy Vey Daily",
+   "category": "news",
+   "url": "https://oyveydaily.com",
+   "color": "#f2db37",
+   "description": "Jewish news, stories and entertainment."
+  },
+  {
+   "id": "shukjeru",
+   "name": "ShukJeru",
+   "category": "shopping",
+   "url": "https://shukjeru.com",
+   "color": "#01444c",
+   "description": "Jerusalem's English-speaking community and marketplace."
+  },
+  {
+   "id": "parnassah",
+   "name": "Parnassah",
+   "category": "work",
+   "url": "https://parnassah.org",
+   "color": "#0d294d",
+   "description": "Connecting Jewish employers and job seekers."
+  },
+  {
+   "id": "heimishe-helpers",
+   "name": "Heimishe Helpers",
+   "category": "home",
+   "url": "https://heimishehelpers.app",
+   "color": "#123c55",
+   "description": "Home improvement, maintenance and local professional services."
+  },
+  {
+   "id": "atarah",
+   "name": "Atarah",
+   "category": "travel",
+   "url": "https://atarah.app",
+   "color": "#211a11",
+   "description": "Luxury concierge, hospitality and personalized experiences in Israel."
+  },
+  {
+   "id": "my-guy-in-israel",
+   "name": "My Guy in Israel",
+   "category": "israel-help",
+   "url": "https://myguyinisrael.com",
+   "color": "#201809",
+   "description": "Personal assistance, errands and everyday support throughout Israel."
+  }
+ ]
+}
