@@ -18,27 +18,27 @@
   },
   {
    "id": "news",
-   "name": "News & Media"
+   "name": "News"
   },
   {
    "id": "community",
-   "name": "Community & Social"
+   "name": "Community"
   },
   {
    "id": "shopping",
-   "name": "Shopping & Marketplace"
+   "name": "Marketplace"
   },
   {
    "id": "work",
-   "name": "Jobs & Business"
+   "name": "Jobs"
   },
   {
    "id": "travel",
-   "name": "Travel & Hospitality"
+   "name": "Travel & Simchas"
   },
   {
-   "id": "simchas",
-   "name": "Simchas & Events"
+   "id": "business",
+   "name": "Business & Marketing"
   }
  ],
  "companies": [
@@ -121,6 +121,22 @@
    "url": "https://myguyinisrael.com",
    "color": "#201809",
    "description": "Personal assistance, errands and everyday support throughout Israel."
+  },
+  {
+   "id": "ask-achi",
+   "name": "Ask Achi",
+   "category": "israel-help",
+   "url": "https://askachi.com",
+   "color": "#13278a",
+   "description": "Tell Achi what you need in Israel. A real person answers."
+  },
+  {
+   "id": "minyan-marketing",
+   "name": "Minyan Marketing",
+   "category": "business",
+   "url": "https://marketing.minyangroup.com",
+   "color": "#0b1533",
+   "description": "Websites and marketing for small businesses throughout Israel."
   }
  ]
 }

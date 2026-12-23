@@ -15,6 +15,8 @@ const brands = {
   'heimishe-helpers': { url: 'https://heimishehelpers.app/', heading: 'h1' },
   'atarah': { url: 'https://atarah.app/', frame: 'iframe[title="Atarah"]', heading: 'h1' },
   'my-guy-in-israel': { url: 'https://myguyinisrael.com/', heading: 'h1' },
+  'ask-achi': { url: 'https://askachi.com/', heading: 'h1' },
+  'minyan-marketing': { url: 'https://marketing.minyangroup.com/', heading: 'h1' },
 };
 const [out, ...selected] = process.argv.slice(2);
 if (!out || selected.some((id) => !(id in brands))) throw new Error('Give an output directory followed by optional brand IDs');
