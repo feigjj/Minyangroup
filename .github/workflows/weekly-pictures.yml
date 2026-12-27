@@ -1,8 +1,8 @@
-name: Weekly pictures
+name: Daily pictures
 on:
   workflow_dispatch:
   schedule:
-    - cron: '37 8 * * 0' # Sundays, 10:37 in Israel (11:37 in summer)
+    - cron: '37 8 * * 0-5' # Every day but Shabbos, 10:37 in Israel (11:37 in summer)
   push:
     paths: ['scripts/**', '.github/workflows/weekly-pictures.yml']
 permissions:

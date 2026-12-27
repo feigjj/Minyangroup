@@ -13,11 +13,16 @@ const brands = {
   'shukjeru': { url: 'https://shukjeru.com/', heading: 'h1', cutBefore: /recent community posts/i, matte: '#f9f4e6' },
   'parnassah': { url: 'https://parnassah.org/', heading: 'h1', cutBefore: /find your next job/i, matte: '#faf8f3' },
   'heimishe-helpers': { url: 'https://heimishehelpers.app/', heading: 'h1' },
-  'atarah': { url: 'https://atarah.app/', frame: 'iframe[title="Atarah"]', heading: 'h1' },
+  'atarah': { url: 'https://atarah.app/', heading: 'h1' },
   'my-guy-in-israel': { url: 'https://myguyinisrael.com/', heading: 'h1' },
   'ask-achi': { url: 'https://askachi.com/', heading: 'h1' },
   'minyan-marketing': { url: 'https://marketing.minyangroup.com/', heading: 'h1' },
 };
+// The daily run rests on Yom Tov as well as Shabbos (Israel dates).
+if (process.env.GITHUB_EVENT_NAME === 'schedule') {
+  const today = new Intl.DateTimeFormat('en-u-ca-hebrew', { timeZone: 'Asia/Jerusalem', day: 'numeric', month: 'long' }).format(new Date());
+  if (/^(1|2|10|15|22) Tishri$|^(15|21) Nisan$|^6 Sivan$/.test(today)) { console.log(`Yom Tov (${today}): no pictures today`); process.exit(0); }
+}
 const [out, ...selected] = process.argv.slice(2);
 if (!out || selected.some((id) => !(id in brands))) throw new Error('Give an output directory followed by optional brand IDs');
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome' });
