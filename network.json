@@ -131,6 +131,14 @@
    "description": "Tell Achi what you need in Israel. A real person answers."
   },
   {
+   "id": "heimishe-healers",
+   "name": "Heimishe Healers",
+   "category": "israel-help",
+   "url": "https://heimishehealers.com",
+   "color": "#03325b",
+   "description": "Help finding doctors, nurses and caregivers in Israel."
+  },
+  {
    "id": "minyan-marketing",
    "name": "Minyan Marketing",
    "category": "business",

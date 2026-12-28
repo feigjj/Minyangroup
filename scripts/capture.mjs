@@ -16,6 +16,7 @@ const brands = {
   'atarah': { url: 'https://atarah.app/', heading: 'h1' },
   'my-guy-in-israel': { url: 'https://myguyinisrael.com/', heading: 'h1' },
   'ask-achi': { url: 'https://askachi.com/', heading: 'h1' },
+  'heimishe-healers': { url: 'https://heimishehealers.com/', heading: 'h1' },
   'minyan-marketing': { url: 'https://marketing.minyangroup.com/', heading: 'h1' },
 };
 // The daily run rests on Yom Tov as well as Shabbos (Israel dates).
