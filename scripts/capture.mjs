@@ -18,6 +18,8 @@ const brands = {
   'ask-achi': { url: 'https://askachi.com/', heading: 'h1' },
   'heimishe-healers': { url: 'https://heimishehealers.com/', heading: 'h1' },
   'minyan-marketing': { url: 'https://marketing.minyangroup.com/', heading: 'h1' },
+  'sitters': { url: 'https://sitters.heimishehelpers.com/', heading: 'h1' },
+  'simcha-team': { url: 'https://simcha.minyangroup.com/', heading: 'h1' },
 };
 // The daily run rests on Yom Tov as well as Shabbos (Israel dates).
 if (process.env.GITHUB_EVENT_NAME === 'schedule') {
