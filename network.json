@@ -179,6 +179,14 @@
    "description": "Ask a driver for a pickup or delivery price on WhatsApp."
   },
   {
+   "id": "aliyah",
+   "name": "Aliyah Israel",
+   "category": "israel-help",
+   "url": "https://aliyahisrael.com",
+   "color": "#434f2b",
+   "description": "Local help for families moving to Israel, before and after you land."
+  },
+  {
    "id": "aliyah-israel",
    "name": "Aliyah Israel Land",
    "category": "israel-help",
