@@ -185,6 +185,14 @@
    "url": "https://land.aliyahisrael.com",
    "color": "#434f2b",
    "description": "Buy land and build a home in Israel, from here or abroad."
+  },
+  {
+   "id": "geula-energy",
+   "name": "Geula Energy",
+   "category": "israel-help",
+   "url": "https://geulahenergy.com",
+   "color": "#126861",
+   "description": "A warm invitation to Jews everywhere to visit or move to Israel."
   }
  ]
 }
