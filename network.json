@@ -104,7 +104,11 @@
    "category": "home",
    "url": "https://heimishehelpers.app",
    "color": "#123c55",
-   "description": "Home improvement, maintenance and local professional services."
+   "description": "Home improvement, maintenance and local professional services.",
+   "within": [
+    { "name": "Sitters", "url": "https://sitters.heimishehelpers.com" },
+    { "name": "Moving", "url": "https://moving.heimishehelpers.com" }
+   ]
   },
   {
    "id": "atarah",
@@ -168,15 +172,10 @@
    "category": "israel-help",
    "url": "https://aliyahisrael.com",
    "color": "#434f2b",
-   "description": "Local help for families moving to Israel, before and after you land."
-  },
-  {
-   "id": "aliyah-israel",
-   "name": "Aliyah Israel Land",
-   "category": "israel-help",
-   "url": "https://land.aliyahisrael.com",
-   "color": "#434f2b",
-   "description": "Buy land and build a home in Israel, from here or abroad."
+   "description": "Local help for families moving to Israel, before and after you land.",
+   "within": [
+    { "name": "Land in Israel", "url": "https://land.aliyahisrael.com" }
+   ]
   },
   {
    "id": "geula-energy",

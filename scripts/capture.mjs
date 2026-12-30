@@ -9,7 +9,7 @@ const brands = {
   'torah-games': { url: 'https://torahgames.app/', heading: 'h1', dark: true },
   'torah-everyday': { url: 'https://toraheveryday.app/', heading: 'h1' },
   'instayid': { url: 'https://instayid.com/', heading: 'h1', cutBefore: /what we.re talking about/i, matte: '#f8f7f4' },
-  'oy-vey-daily': { url: 'https://oyveydaily.com/about', heading: 'h1' },
+  'oy-vey-daily': { url: 'https://oyveydaily.com/', heading: 'h1' },
   'shukjeru': { url: 'https://shukjeru.com/', heading: 'h1', cutBefore: /community board|recent community posts/i, matte: '#f9f4e6' },
   'parnassah': { url: 'https://parnassah.org/', heading: 'h1', cutBefore: /open jobs|find your next job/i, matte: '#faf8f3' },
   'heimishe-helpers': { url: 'https://heimishehelpers.app/', heading: 'h1' },
@@ -21,7 +21,6 @@ const brands = {
   'simcha-team': { url: 'https://simcha.minyangroup.com/', heading: 'h1' },
   'yiddle': { url: 'https://questionnaire.minyangroup.com/yiddle.html', heading: 'h1' },
   'aliyah': { url: 'https://aliyahisrael.com/', heading: 'h1' },
-  'aliyah-israel': { url: 'https://land.aliyahisrael.com/', heading: 'h1' },
   'geula-energy': { url: 'https://geulahenergy.com/', heading: 'h1' },
 };
 // The daily run rests on Yom Tov as well as Shabbos (Israel dates).
