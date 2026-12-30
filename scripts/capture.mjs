@@ -21,7 +21,7 @@ const brands = {
   'sitters': { url: 'https://sitters.heimishehelpers.com/', heading: 'h1' },
   'simcha-team': { url: 'https://simcha.minyangroup.com/', heading: 'h1' },
   'yiddle': { url: 'https://questionnaire.minyangroup.com/yiddle.html', heading: 'h1' },
-  'aliyah-israel': { url: 'https://aliyahisrael.com/', heading: 'h1' },
+  'aliyah-israel': { url: 'https://land.aliyahisrael.com/', heading: 'h1' },
   'pickup-note': { url: 'https://pickup.heimishehelpers.com/', heading: 'h1' },
 };
 // The daily run rests on Yom Tov as well as Shabbos (Israel dates).
