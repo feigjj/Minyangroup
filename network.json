@@ -161,6 +161,22 @@
    "url": "https://simcha.minyangroup.com",
    "color": "#103f30",
    "description": "A free simcha planner for English-speaking families in Israel."
+  },
+  {
+   "id": "yiddle",
+   "name": "Yiddle",
+   "category": "community",
+   "url": "https://questionnaire.minyangroup.com",
+   "color": "#183c35",
+   "description": "Short, fun Jewish personality quizzes to take and share."
+  },
+  {
+   "id": "pickup-note",
+   "name": "Pickup Note",
+   "category": "home",
+   "url": "https://pickup.heimishehelpers.com",
+   "color": "#123c55",
+   "description": "Ask a driver for a pickup or delivery price on WhatsApp."
   }
  ]
 }
