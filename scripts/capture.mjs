@@ -24,7 +24,6 @@ const brands = {
   'aliyah': { url: 'https://aliyahisrael.com/', heading: 'h1' },
   'aliyah-israel': { url: 'https://land.aliyahisrael.com/', heading: 'h1' },
   'geula-energy': { url: 'https://geulahenergy.com/', heading: 'h1' },
-  'pickup-note': { url: 'https://moving.heimishehelpers.com/', heading: 'h1' },
 };
 // The daily run rests on Yom Tov as well as Shabbos (Israel dates).
 if (process.env.GITHUB_EVENT_NAME === 'schedule') {

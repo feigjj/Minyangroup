@@ -171,14 +171,6 @@
    "description": "Short, fun Jewish personality quizzes to take and share."
   },
   {
-   "id": "pickup-note",
-   "name": "Moving",
-   "category": "home",
-   "url": "https://moving.heimishehelpers.com",
-   "color": "#123c55",
-   "description": "Ask a driver for a pickup or delivery price on WhatsApp."
-  },
-  {
    "id": "aliyah",
    "name": "Aliyah Israel",
    "category": "israel-help",
