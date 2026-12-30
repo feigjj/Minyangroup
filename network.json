@@ -147,14 +147,6 @@
    "description": "Websites and marketing for small businesses throughout Israel."
   },
   {
-   "id": "sitters",
-   "name": "Sitters",
-   "category": "kids",
-   "url": "https://sitters.heimishehelpers.com",
-   "color": "#25483b",
-   "description": "Babysitters and chesed girls for English-speaking families."
-  },
-  {
    "id": "simcha-team",
    "name": "Simcha Team",
    "category": "travel",
